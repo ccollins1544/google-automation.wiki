@@ -1,6 +1,6 @@
 ## 2. Phillips Hue Lights
 
-#### 1.1 Example Routine 1
+#### 2.1 Example Routine 1
 > When I say "I'm ready"
 > Or at 6:15 AM on Mon,Tue,Wed,Thur,Fri
 The google Assistant should...
