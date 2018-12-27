@@ -4,7 +4,7 @@
 
 #### 1.1 Set Computer Volume
 Files Needed:
-* **[Set computer volume.p2r](https://github.com/ccollins1544/google-automation/blob/master/assets/Set%20computer%20volume.p2r)** package
+* **[Set computer volume.p2r](https://github.com/ccollins1544/google-automation/blob/master/push2run/Set%20computer%20volume.p2r)** package
 * **[setvolume.bat](https://github.com/ccollins1544/google-automation/blob/master/assets/setvolume.bat)** script
 * **nircmd.exe*** - Can be downloaded from this repo [here](https://github.com/ccollins1544/google-automation/blob/master/assets/nircmd-x64.zip) or the official site [here](http://nircmd.nirsoft.net/)
 
