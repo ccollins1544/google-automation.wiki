@@ -4,9 +4,9 @@
 
 #### 1.1 Set Computer Volume
 Files Needed:
-* **[Set computer volume.p2r](push2run/Set%20computer%20volume.p2r)** package
-* **[setvolume.bat](assets/setvolume.bat)** script
-* **nircmd.exe*** - Can be downloaded from this repo [here](assets/nircmd-x64.zip) or the official site [here](http://nircmd.nirsoft.net/)
+* **[Set computer volume.p2r](https://github.com/ccollins1544/google-automation/blob/master/assets/Set%20computer%20volume.p2r)** package
+* **[setvolume.bat](https://github.com/ccollins1544/google-automation/blob/master/assets/setvolume.bat)** script
+* **nircmd.exe*** - Can be downloaded from this repo [here](https://github.com/ccollins1544/google-automation/blob/master/assets/nircmd-x64.zip) or the official site [here](http://nircmd.nirsoft.net/)
 
 Save all these files in **C:\Windows\AdminArsenal\** and double click on **Set computer volume.p2r** once you have it downloaded. It should automatically load into your push2run program and look like this,
 ![set-computer-volume](https://github.com/ccollins1544/google-automation/blob/master/img/set-computer-volume.png)
