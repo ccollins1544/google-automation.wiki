@@ -16,3 +16,6 @@ Save all these files in **C:\Windows\AdminArsenal\** and double click on **Set c
 "C:\Windows\AdminArsenal\nircmd.exe" setsysvolume %vol%
 ```
 Where **%vol%** is set based on what get's passed into the batch file as the "**volume percentage**" value. If you look in the batch file you'll see I couldn't just set vol=50 to get 50% volume. The value "**32818**" represents **50**% volume. That's just how nircmd works I guess but I went ahead and set all the possible conversions from 1%-100% for you in the batch file. 
+
+******
+[back](Home)
