@@ -4,14 +4,14 @@
 Most of the p2r scripts are pretty straight forward and you can just download them from the assets folder and double click on them to get them loaded. So I probably wont list them all out here just the ones that are more complex. You can easily see how they work by looking at the configuration settings.
 
 #### Table of Contents
-|             #               | Section                                       | Short Description                          |
-|:---------------------------:|:----------------------------------------------|:-------------------------------------------|
-| [1](#1-set-computer-volume) | [Set Computer Volume](#1-set-computer-volume) | Set computer volume with google assistant. |
-| [2](#2-close-all-programs)  | [Close All Programs](#2-close-all-programs)   | Close all running programs on your PC.     |
-| [3](#3-shutdown-pc)         | [Shutdown PC](#3-shutdown-pc)                 | Shutdown computer with google assistant.   |
+|             #                   | Section                                       | Short Description                          |
+|:-------------------------------:|:----------------------------------------------|:-------------------------------------------|
+| [1](#1-set-computer-volume)     | [Set Computer Volume](#1-set-computer-volume) | Set computer volume with google assistant. |
+| [2](#2-close-all-programs)      | [Close All Programs](#2-close-all-programs)   | Close all running programs on your PC.     |
+| [3](#3-shutdown-pc-restart-pc)  | [Shutdown PC](#3-shutdown-pc-restart-pc)      | Shutdown computer with google assistant.   |
 
 ******
-## 1 Set Computer Volume
+## 1. Set Computer Volume
 Files Needed:
 * **[Set computer volume.p2r](https://github.com/ccollins1544/google-automation/blob/master/push2run/Set%20computer%20volume.p2r)** package
 * **[setvolume.bat](https://github.com/ccollins1544/google-automation/blob/master/assets/setvolume.bat)** script
